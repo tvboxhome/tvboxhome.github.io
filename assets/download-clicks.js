@@ -2,7 +2,7 @@
 (async function loadDownloadClicks() {
   const counters = [
     ['download-tvbox-2-6-0', 'tvbox-current-clicks'],
-    ['download-tvboxhome-1-2-1', 'home-current-clicks']
+    ['download-tvboxhome-1-3-0', 'home-current-clicks']
   ];
   await Promise.allSettled(counters.map(async ([event, id]) => {
     const controller = new AbortController();
